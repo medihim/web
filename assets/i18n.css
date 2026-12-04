@@ -30,6 +30,18 @@ html[lang="zh-Hans"] body{font-family:Pretendard,"Noto Sans SC","PingFang SC","M
 html[lang="zh-Hant-TW"] body{font-family:Pretendard,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:0}
 /* Korean pages use word-break:keep-all (breaks only at spaces). Japanese and Chinese have no spaces,
    so keep-all leaves lines unbreakable. Reset it and use phrase-aware breaking where supported. */
-html[lang="ja"] *,html[lang="zh-Hans"] *,html[lang="zh-Hant-TW"] *{word-break:normal!important;line-break:strict}
+html[lang="ja"] *,html[lang="zh-Hans"] *,html[lang="zh-Hant-TW"] *{word-break:normal!important;line-break:strict;overflow-wrap:anywhere}
 @supports (word-break:auto-phrase){html[lang="ja"] *{word-break:auto-phrase!important}}
 html[lang="ja"] :is(h1,h2,h3,strong),html[lang="zh-Hans"] :is(h1,h2,h3,strong),html[lang="zh-Hant-TW"] :is(h1,h2,h3,strong){letter-spacing:-.02em;text-wrap:balance}
+/* Korean pages carry only the compact menu (no pills), shown at every width */
+.nav:not(:has(.lang-switch))>.lang-menu{display:block;margin-left:4px}
+@media(max-width:900px){.nav:not(:has(.lang-switch))>.lang-menu{margin-left:auto}}
+/* Tablet widths (901–1180px): keep the header on one line with the language menu added */
+@media(min-width:901px) and (max-width:1180px){
+  .nav:has(.lang-menu){gap:14px}
+  .nav:has(.lang-menu) .gnb{gap:14px}
+  .nav:has(.lang-menu) .gnb a,.nav:has(.lang-menu)>.cta{white-space:nowrap}
+  .nav:has(.lang-menu) .logo{width:clamp(150px,17vw,200px)}
+  .nav:has(.lang-menu)>.cta{padding:12px 16px}
+  .lang-menu summary{padding:0 9px}
+}

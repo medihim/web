@@ -1,5 +1,7 @@
 (function () {
   'use strict';
+  var LANG=(document.documentElement.getAttribute('lang')||'ko').toLowerCase();
+  var REC={ko:'현재 페이지에서 추천',en:'Recommended for this page',ja:'このページからのおすすめ','zh-hans':'本页推荐','zh-hant-tw':'本頁推薦'};
 
   var params = new URLSearchParams(location.search);
   var source = params.get('source') || 'home';
@@ -24,7 +26,7 @@
       card.classList.add('is-recommended');
       var badge = document.createElement('span');
       badge.className = 'inquiry-recommendation';
-      badge.textContent = '현재 페이지에서 추천';
+      badge.textContent = REC[LANG] || REC.ko;
       card.prepend(badge);
     }
   });

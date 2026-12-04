@@ -18,13 +18,14 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   <meta property="og:image:height" content="630">
   <meta property="og:image:type" content="image/png">
   <meta property="og:image:alt" content="{{og_image_alt}}">
-{{@og_locale}}  <meta name="twitter:card" content="summary_large_image">
+{{@og_locale}}
+  <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="https://www.medihim.com/assets/medihim-og-20260718-v2.png">
   <title>{{title}}</title>
-  <link rel="stylesheet" href="../assets/style.css">
-  <link rel="stylesheet" href="../assets/company-subpage-banner.css">
-  <link rel="stylesheet" href="../assets/brand-refresh-20260718.css?v=20260718-01">
-  <link rel="stylesheet" href="../assets/i18n.css">
+  <link rel="stylesheet" href="assets/style.css">
+  <link rel="stylesheet" href="assets/company-subpage-banner.css">
+  <link rel="stylesheet" href="assets/brand-refresh-20260718.css?v=20260718-01">
+  <link rel="stylesheet" href="assets/i18n.css">
 <!-- Meta Pixel Code -->
 <script>
 !function(f,b,e,v,n,t,s)
@@ -42,7 +43,7 @@ fbq('track', 'PageView');
 src="https://www.facebook.com/tr?id=1843924813683715&ev=PageView&noscript=1"
 /></noscript>
 <!-- End Meta Pixel Code -->
-  <script src="../assets/analytics-events.js" defer></script>
+  <script src="assets/analytics-events.js" defer></script>
   <link rel="canonical" href="{{@self_url}}">
   <link rel="alternate" hreflang="ko" href="https://www.medihim.com/company-overview.html">
   <link rel="alternate" hreflang="en" href="https://www.medihim.com/en/company-overview.html">
@@ -58,7 +59,7 @@ src="https://www.facebook.com/tr?id=1843924813683715&ev=PageView&noscript=1"
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-WMF62DRR"
 height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <!-- End Google Tag Manager (noscript) -->
-  <header><div class="wrap nav"><a href="index.html"><img class="logo" src="../assets/medihim-logo.png" alt="{{logo_alt}}"></a><nav class="gnb"><a class="active" href="company.html">{{nav_company}}</a><a href="business.html">{{nav_business}}</a><a href="platform.html">{{nav_platform}}</a><a href="projects.html">{{nav_projects}}</a><a href="insights.html">{{nav_insights}}</a></nav>{{@lang_switch}}<a class="cta" href="contact.html">{{cta}}</a><a class="mobile cta" href="contact.html">{{cta_mobile}}</a></div></header>
+  {{@header:company}}
   <main>
     <section class="company-page-hero" data-company-page="overview">
       <div class="wrap company-page-hero-inner"><div class="company-page-hero-copy"><div class="breadcrumbs"><a href="index.html">{{bc_home}}</a> › <a href="company.html">{{bc_company}}</a> › {{bc_self}}</div><span class="company-page-index">01 / ABOUT MEDIHIM</span><p class="company-page-kicker">FROM CHOICE TO GROWTH</p><h1>{{hero_h1}}</h1><p class="company-page-summary">{{hero_summary}}</p><div class="actions"><a class="btn" href="mission-vision.html">{{btn_mission}}</a><a class="btn light" href="business.html">{{btn_services}}</a></div></div></div>
@@ -96,7 +97,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <section class="brand-section soft">
       <div class="wrap ippeo-bridge">
-        <div class="ippeo-bridge__logo"><img src="../assets/ippeo-logo.webp" alt="{{ippeo_alt}}"></div>
+        <div class="ippeo-bridge__logo"><img src="assets/ippeo-logo.webp" alt="{{ippeo_alt}}"></div>
         <div><span class="brand-label">IPPEO PLATFORM</span><h2>{{ippeo_h2}}</h2><p>{{ippeo_p}}</p><div class="actions"><a class="btn" href="ippeo.html">{{btn_ippeo}}</a><a class="btn light" href="patient-journey.html">{{btn_journey}}</a></div></div>
       </div>
     </section>
@@ -135,7 +136,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="wrap brand-cta__inner"><div><h2>{{cta_h2}}</h2><p>{{cta_p}}</p></div><div class="actions"><a class="btn" href="partner-inquiry.html">{{btn_partner}}</a><a class="btn light" href="contact.html">{{btn_contact}}</a></div></div>
     </section>
   </main>
-  <footer><div class="wrap foot"><div><img src="../assets/medihim-logo.png" style="width:210px;filter:brightness(0) invert(1);opacity:.9" alt="{{logo_alt}}"><p>{{foot_tagline}}</p></div><div><h4>{{fh_company}}</h4><a href="company.html">{{f_about}}</a><a href="mission-vision.html">{{f_mission}}</a><a href="history.html">{{f_history}}</a></div><div><h4>{{fh_business}}</h4><a href="business.html">{{f_services}}</a><a href="platform.html">{{f_platform}}</a><a href="projects.html">{{f_projects}}</a></div><div><h4>{{fh_contact}}</h4><a href="partner-inquiry.html">{{f_partner}}</a><a href="institution-investment.html">{{f_inst}}</a><a href="{{ippeo_url}}" target="_blank" rel="noopener">{{f_patients}}</a></div></div></footer>
-  <script src="../assets/inquiry-routing.js"></script><script src="../assets/scroll-controls.js"></script><script src="../assets/mobile-nav.js"></script>
+  {{@footer}}
+  <script src="assets/inquiry-routing.js"></script><script src="assets/scroll-controls.js"></script><script src="assets/mobile-nav.js"></script>
 </body>
 </html>

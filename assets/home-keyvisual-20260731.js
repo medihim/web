@@ -273,9 +273,12 @@
     var timer = 0;
     var tick = 0;
 
+    var KV_LANG = (document.documentElement.getAttribute("lang") || "ko").toLowerCase();
+    var KV_UNIT = { ko: "건", en: "", ja: "件", "zh-hans": "件", "zh-hant-tw": "件" }[KV_LANG];
+    if (KV_UNIT === undefined) KV_UNIT = "건";
     function format(name, value) {
       if (name === "consultations") {
-        return Math.round(value).toLocaleString("ko-KR") + "건";
+        return Math.round(value).toLocaleString("ko-KR") + KV_UNIT;
       }
       if (name === "conversion") {
         return "+" + value.toFixed(1) + "%";
@@ -334,7 +337,7 @@
     values.conversion = 0;
     values.confidence = 0;
     matching.textContent = "0.0%";
-    consultations.textContent = "0건";
+    consultations.textContent = "0" + KV_UNIT;
     conversion.textContent = "+0.0%";
     confidence.textContent = "0.0%";
     update(true);
