@@ -1,26 +1,35 @@
-/* Language switcher (KO / EN / JA / ZH-TW) — shared by all language versions */
+/* Language switcher (KO / EN / JA / ZH-CN / ZH-TW) — shared by all language versions */
 .lang-switch{display:flex;align-items:center;gap:2px;margin-left:4px;padding:3px;border:1px solid var(--line);border-radius:999px;background:#fff;font-size:12px;font-weight:800;line-height:1;white-space:nowrap}
-.lang-switch a{padding:7px 9px;border-radius:999px;color:var(--muted)}
+.lang-switch a{padding:7px 8px;border-radius:999px;color:var(--muted)}
 .lang-switch a:hover{color:var(--ink)}
 .lang-switch a[aria-current="true"]{background:var(--brand);color:#fff}
-.nav>.lang-switch+.cta{margin-left:0}
-.lang-switch .ls-short{display:none}
-@media(max-width:900px){
-  .nav:has(.lang-switch){gap:8px}
-  .nav:has(.lang-switch) .logo{width:132px}
-  .lang-switch{margin-left:auto;padding:2px;font-size:11px}
-  .lang-switch a{padding:6px 6px}
-  .lang-switch .ls-full{display:none}
-  .lang-switch .ls-short{display:inline}
-  .nav>.lang-switch~.mobile{margin-left:0}
+.lang-menu{display:none;position:relative}
+.lang-menu summary{display:flex;align-items:center;gap:5px;height:38px;padding:0 11px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--ink);font-size:12px;font-weight:800;cursor:pointer;list-style:none;white-space:nowrap}
+.lang-menu summary::-webkit-details-marker{display:none}
+.lang-menu summary svg{color:var(--brand)}
+.lang-menu[open] summary{border-color:var(--brand)}
+.lang-menu__list{position:absolute;right:0;top:calc(100% + 8px);z-index:40;min-width:150px;padding:6px;border:1px solid var(--line);border-radius:14px;background:#fff;box-shadow:0 14px 36px rgba(16,43,54,.16)}
+.lang-menu__list a{display:block;padding:10px 12px;border-radius:9px;font-size:14px;font-weight:700;color:var(--ink)}
+.lang-menu__list a[aria-current="true"]{background:#e9f7f9;color:var(--deep)}
+.nav:has(.lang-switch)>.cta{white-space:nowrap}
+/* Pills need ~1180px with the menu beside them; below that, the compact menu */
+@media(max-width:1180px){
+  .lang-switch{display:none}
+  .lang-menu{display:block}
 }
-/* Latin / Japanese / Traditional Chinese typography */
+@media(max-width:900px){
+  .lang-menu{margin-left:auto}
+  .nav:has(.lang-menu){gap:8px}
+  .nav>.lang-menu~.mobile{margin-left:0}
+}
+/* Typography per language */
 html[lang="en"] body{letter-spacing:-.005em;word-break:normal}
 html[lang="en"] h1,html[lang="en"] h2{letter-spacing:-.03em}
 html[lang="ja"] body{font-family:Pretendard,"Noto Sans JP","Hiragino Sans","Yu Gothic",sans-serif;letter-spacing:0}
+html[lang="zh-Hans"] body{font-family:Pretendard,"Noto Sans SC","PingFang SC","Microsoft YaHei",sans-serif;letter-spacing:0}
 html[lang="zh-Hant-TW"] body{font-family:Pretendard,"Noto Sans TC","PingFang TC","Microsoft JhengHei",sans-serif;letter-spacing:0}
 /* Korean pages use word-break:keep-all (breaks only at spaces). Japanese and Chinese have no spaces,
    so keep-all leaves lines unbreakable. Reset it and use phrase-aware breaking where supported. */
-html[lang="ja"] *,html[lang="zh-Hant-TW"] *{word-break:normal!important;line-break:strict}
+html[lang="ja"] *,html[lang="zh-Hans"] *,html[lang="zh-Hant-TW"] *{word-break:normal!important;line-break:strict}
 @supports (word-break:auto-phrase){html[lang="ja"] *{word-break:auto-phrase!important}}
-html[lang="ja"] :is(h1,h2,h3,strong),html[lang="zh-Hant-TW"] :is(h1,h2,h3,strong){letter-spacing:-.02em;text-wrap:balance}
+html[lang="ja"] :is(h1,h2,h3,strong),html[lang="zh-Hans"] :is(h1,h2,h3,strong),html[lang="zh-Hant-TW"] :is(h1,h2,h3,strong){letter-spacing:-.02em;text-wrap:balance}

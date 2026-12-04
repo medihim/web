@@ -7,7 +7,7 @@ Folder layout (folders starting with "_" are not published by GitHub Pages):
   _i18n/strings/<lang>/<page>.json   page text
   _i18n/build.py                this script
 
-Output: en/<page>.html, ja/<page>.html, zh-tw/<page>.html
+Output: en/<page>.html, ja/<page>.html, zh-cn/<page>.html, zh-tw/<page>.html
 Korean pages stay as they are in the site root.
 
 Usage: python3 _i18n/build.py            (all pages, all languages)
@@ -24,9 +24,10 @@ LANGS = {
     "ko":    ("",      "ko",          "ko",          "ko_KR",   ("KO", "KO")),
     "en":    ("en",    "en",          "en",          "en_US",   ("EN", "EN")),
     "ja":    ("ja",    "ja",          "ja",          "ja_JP",   ("日本語", "日本")),
+    "zh-cn": ("zh-cn", "zh-Hans",     "zh-Hans",     "zh_CN",   ("简体中文", "简中")),
     "zh-tw": ("zh-tw", "zh-Hant-TW",  "zh-Hant-TW",  "zh_TW",   ("繁體中文", "繁中")),
 }
-BUILD_LANGS = ["en", "ja", "zh-tw"]
+BUILD_LANGS = ["en", "ja", "zh-cn", "zh-tw"]
 
 
 def url_of(lang, page):
@@ -44,12 +45,19 @@ def rel_href(from_lang, to_lang, page):
 
 
 def lang_switch(cur, page, label):
-    links = []
+    """Desktop: inline pills. Mobile (<=900px): one chip with the current language that opens a list."""
+    pills, items = [], []
     for code, (_, html_lang, hreflang, _, (full, short)) in LANGS.items():
         current = ' aria-current="true"' if code == cur else ""
-        text = full if full == short else f'<span class="ls-full">{full}</span><span class="ls-short">{short}</span>'
-        links.append(f'<a href="{rel_href(cur, code, page)}" hreflang="{hreflang}" lang="{html_lang}"{current}>{text}</a>')
-    return f'<div class="lang-switch" aria-label="{label}">' + "".join(links) + "</div>"
+        href = rel_href(cur, code, page)
+        pills.append(f'<a href="{href}" hreflang="{hreflang}" lang="{html_lang}"{current}>{full}</a>')
+        items.append(f'<a href="{href}" hreflang="{hreflang}" lang="{html_lang}"{current}>{full}</a>')
+    cur_short = LANGS[cur][4][1]
+    globe = ('<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true" fill="none" stroke="currentColor" '
+             'stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.8 2.5 15.2 0 18M12 3c-2.5 2.8-2.5 15.2 0 18"/></svg>')
+    return (f'<div class="lang-switch" aria-label="{label}">' + "".join(pills) + "</div>"
+            f'<details class="lang-menu"><summary aria-label="{label}">{globe}<span>{cur_short}</span></summary>'
+            f'<div class="lang-menu__list">' + "".join(items) + "</div></details>")
 
 
 def hreflang_block(page):

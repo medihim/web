@@ -5,6 +5,7 @@
     ko:{contactHead:'문의',ig1:'메디힘 Instagram ↗',ig1l:'메디힘 인스타그램 새 창에서 열기',ig2:'이뻐 Japan Instagram ↗',ig2l:'이뻐 일본 공식 인스타그램 새 창에서 열기',infoLabel:'메디힘 사업자 정보',bizNo:'사업자번호',regNo:'외국인환자 유치사업자 등록번호',regVal:'A-2026-01-06978호',addr:'주소',addrVal:'서울 서초구 잠원동 25-13 리더스빌딩 2F',rights:'본 사이트의 모든 콘텐츠(텍스트, 이미지, 디자인, UI 등)의 저작권은 ㈜메디힘에 있으며, 사전 서면 동의 없이 전재, 전송, 복제, 배포, 스크래핑, 변형 및 상업적 이용을 금합니다.',open:'전체 메뉴 열기',close:'전체 메뉴 닫기',closeShort:'메뉴 닫기',panel:'모바일 전체 메뉴',cta:'메디힘에 문의하기'},
     en:{contactHead:'Contact',ig1:'Medihim Instagram ↗',ig1l:'Open Medihim Instagram in a new window',ig2:'IPPEO Japan Instagram ↗',ig2l:'Open IPPEO Japan Instagram in a new window',infoLabel:'Medihim company information',bizNo:'Business Registration No.',regNo:'Foreign Patient Attraction Business Registration No.',regVal:'A-2026-01-06978',addr:'Address',addrVal:'2F Leaders Building, 25-13 Jamwon-dong, Seocho-gu, Seoul, Korea',rights:'All content on this site (text, images, design, UI, etc.) is copyrighted by Medihim Inc. Reproduction, transmission, copying, distribution, scraping, modification or commercial use without prior written consent is prohibited.',open:'Open menu',close:'Close menu',closeShort:'Close menu',panel:'Mobile menu',cta:'Contact Medihim'},
     ja:{contactHead:'お問い合わせ',ig1:'メディヒム Instagram ↗',ig1l:'メディヒムのInstagramを新しいウィンドウで開く',ig2:'イッポ Japan Instagram ↗',ig2l:'イッポ日本公式Instagramを新しいウィンドウで開く',infoLabel:'メディヒム 会社情報',bizNo:'事業者登録番号',regNo:'外国人患者誘致事業者登録番号',regVal:'A-2026-01-06978',addr:'所在地',addrVal:'韓国ソウル特別市瑞草区蚕院洞25-13 リーダースビル2F',rights:'本サイトのすべてのコンテンツ（テキスト、画像、デザイン、UIなど）の著作権は株式会社メディヒムに帰属します。事前の書面による同意なく、転載、送信、複製、配布、スクレイピング、改変および商業的利用を行うことを禁じます。',open:'メニューを開く',close:'メニューを閉じる',closeShort:'メニューを閉じる',panel:'モバイルメニュー',cta:'メディヒムに問い合わせる'},
+    'zh-hans':{contactHead:'联系我们',ig1:'Medihim Instagram ↗',ig1l:'在新窗口打开 Medihim Instagram',ig2:'IPPEO Japan Instagram ↗',ig2l:'在新窗口打开 IPPEO 日本官方 Instagram',infoLabel:'Medihim 公司信息',bizNo:'企业登记号',regNo:'外国人患者招揽事业者登记号',regVal:'A-2026-01-06978',addr:'地址',addrVal:'韩国首尔特别市瑞草区蚕院洞25-13 Leaders大厦2F',rights:'本网站所有内容（文字、图片、设计、UI等）的著作权均归Medihim株式会社所有。未经事先书面同意，禁止转载、传输、复制、发布、爬取、修改及商业使用。',open:'打开菜单',close:'关闭菜单',closeShort:'关闭菜单',panel:'移动端菜单',cta:'联系 Medihim'},
     'zh-hant-tw':{contactHead:'聯絡我們',ig1:'Medihim Instagram ↗',ig1l:'在新視窗開啟 Medihim Instagram',ig2:'IPPEO Japan Instagram ↗',ig2l:'在新視窗開啟 IPPEO 日本官方 Instagram',infoLabel:'Medihim 公司資訊',bizNo:'事業登記號碼',regNo:'外國人患者招攬業者登記號碼',regVal:'A-2026-01-06978',addr:'地址',addrVal:'韓國首爾特別市瑞草區蠶院洞25-13 Leaders大樓2F',rights:'本網站所有內容（文字、圖片、設計、UI等）之著作權均屬於Medihim股份有限公司。未經事前書面同意，禁止轉載、傳輸、複製、散布、爬取、改作及商業利用。',open:'開啟選單',close:'關閉選單',closeShort:'關閉選單',panel:'行動版選單',cta:'聯絡 Medihim'}
   };
   var T=I18N[LANG]||I18N.ko;
@@ -55,6 +56,7 @@
       '<p class="footer-copyright">Copyright © 2026 medihim Inc. All Rights Reserved.</p>';
     footer.appendChild(legal);
   }
+  document.addEventListener('click',function(event){var open=document.querySelectorAll('details.lang-menu[open]');for(var i=0;i<open.length;i++){if(!open[i].contains(event.target))open[i].removeAttribute('open')}});
   ensureInstagramFooterLinks();
   ensureFooterLegal();
   if(document.querySelector('.mh-menu-toggle'))return;
