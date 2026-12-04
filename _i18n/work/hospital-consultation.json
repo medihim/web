@@ -1,73 +1,357 @@
 {
-"t001": ["We diagnose challenges in international patient acquisition, global marketing, consultation and CRM, and hospital operations.", "海外患者誘致、グローバルマーケティング、相談・CRM、病院運営の課題を診断します。", "診斷海外患者招攬、全球行銷、諮詢與 CRM 及醫院營運課題。"],
-"t002": ["Hospital Growth Consultation | Medihim", "病院成長のご相談 | メディヒム", "醫院成長諮詢 | Medihim"],
-"t003": ["We diagnose challenges in international patient acquisition, global marketing, consultation and CRM, and hospital operations.", "海外患者誘致、グローバルマーケティング、相談・CRM、病院運営の課題を診断します。", "診斷海外患者招攬、全球行銷、諮詢與 CRM 及醫院營運課題。"],
-"t004": ["Medihim | Connecting international patients' healthcare choices with the sustainable growth of hospitals.", "メディヒム | 海外の患者様の医療選択と、病院の持続的な成長をつなぎます。", "Medihim | 連結海外患者的醫療選擇與醫院的永續成長。"],
-"t005": ["Enter the hospital name", "病院名をご記入ください", "請輸入醫院名稱"],
-"t006": ["Enter your name", "お名前をご記入ください", "請輸入姓名"],
-"t007": ["e.g. Gangnam-gu, Seoul", "例：ソウル江南区", "例：首爾江南區"],
-"t008": ["e.g. Dermatology, Plastic surgery", "例：皮膚科、美容外科", "例：皮膚科、整形外科"],
-"t009": ["Please describe your current problem and the goal you expect in detail.", "現在の課題と期待する目標を具体的にご記入ください。", "請具體填寫目前的問題與期望目標。"],
-"t010": ["e.g. June 25, afternoon", "例：6月25日 午後", "例：6 月 25 日下午"],
-"t011": ["Hospital Growth Consultation | Medihim", "病院成長のご相談 | メディヒム", "醫院成長諮詢 | Medihim"],
-"t012": ["<a href=\"index.html\">Home</a> › <a href=\"contact.html\">Contact</a> › Hospital Growth Consultation", "<a href=\"index.html\">ホーム</a> › <a href=\"contact.html\">お問い合わせ</a> › 病院成長のご相談", "<a href=\"index.html\">首頁</a> › <a href=\"contact.html\">聯絡我們</a> › 醫院成長諮詢"],
-"t013": ["Hospital Growth Consultation", "病院成長のご相談", "醫院成長諮詢"],
-"t014": ["We diagnose challenges in international patient acquisition, global marketing, consultation and CRM, and hospital operations.", "海外患者誘致、グローバルマーケティング、相談・CRM、病院運営の課題を診断します。", "診斷海外患者招攬、全球行銷、諮詢與 CRM 及醫院營運課題。"],
-"t015": ["<b>Do not enter sensitive information</b><br>Do not enter patients' personal or medical information such as names, national ID numbers, passport numbers, medical records, prescriptions or test results.", "<b>機微情報の入力禁止</b><br>患者様のお名前、住民登録番号、パスポート番号、診療記録、処方箋、検査結果など、患者様の個人情報と医療情報は入力しないでください。", "<b>請勿輸入敏感資訊</b><br>請勿輸入患者姓名、身分證號、護照號碼、病歷、處方箋、檢查結果等患者個人資料與醫療資訊。"],
-"t016": ["Basic information", "基本情報", "基本資訊"],
-"t017": ["Hospital name<span class=\"required\">*</span>", "病院名<span class=\"required\">*</span>", "醫院名稱<span class=\"required\">*</span>"],
-"t018": ["Contact person<span class=\"required\">*</span>", "ご担当者名<span class=\"required\">*</span>", "聯絡人<span class=\"required\">*</span>"],
-"t019": ["Phone<span class=\"required\">*</span>", "電話番号<span class=\"required\">*</span>", "電話<span class=\"required\">*</span>"],
-"t020": ["Email<span class=\"required\">*</span>", "メールアドレス<span class=\"required\">*</span>", "電子郵件<span class=\"required\">*</span>"],
-"t021": ["Hospital location", "病院の所在地", "醫院所在地"],
-"t022": ["Specialty<span class=\"required\">*</span>", "診療科目<span class=\"required\">*</span>", "科別<span class=\"required\">*</span>"],
-"t023": ["Consultation details", "ご相談の内容", "諮詢資訊"],
-"t024": ["Service of interest<span class=\"required\">*</span>", "ご希望の事業領域<span class=\"required\">*</span>", "希望業務領域<span class=\"required\">*</span>"],
-"t025": ["Please select", "選択してください", "請選擇"],
-"t026": ["Joining the IPPEO platform", "イッポへの参加", "加入 IPPEO 平台"],
-"t027": ["International patient acquisition", "海外患者誘致", "海外患者招攬"],
-"t028": ["Global hospital marketing", "グローバル病院マーケティング", "全球醫院行銷"],
-"t029": ["Consultation & booking operations", "相談・予約運営", "諮詢與預約營運"],
-"t030": ["CRM & data setup", "CRM・データ構築", "CRM 與數據建置"],
-"t031": ["Hospital operations consulting", "病院運営コンサルティング", "醫院營運顧問"],
-"t032": ["MSO & new business", "MSO・新規事業", "MSO 與新事業"],
-"t033": ["Target country<span class=\"required\">*</span>", "ご希望の国<span class=\"required\">*</span>", "目標國家<span class=\"required\">*</span>"],
-"t034": ["Please select", "選択してください", "請選擇"],
-"t035": ["Japan", "日本", "日本"],
-"t036": ["China", "中国", "中國"],
-"t037": ["English-speaking markets", "英語圏", "英語市場"],
-"t038": ["Southeast Asia", "東南アジア", "東南亞"],
-"t039": ["Multiple countries", "複数の国", "多個國家"],
-"t040": ["Undecided", "未定", "未定"],
-"t041": ["Currently working with international patients?", "現在の海外患者対応の状況", "目前是否接待海外患者"],
-"t042": ["Please select", "選択してください", "請選擇"],
-"t043": ["Yes, currently", "対応中", "營運中"],
-"t044": ["Preparing", "準備中", "準備中"],
-"t045": ["Have done so before", "対応経験あり", "曾有經驗"],
-"t046": ["Considering for the first time", "初めて検討中", "首次評估"],
-"t047": ["Monthly marketing budget", "月間マーケティング予算", "每月行銷預算"],
-"t048": ["Please select", "選択してください", "請選擇"],
-"t049": ["Under KRW 5M", "500万ウォン未満", "未滿 500 萬韓元"],
-"t050": ["KRW 5M–10M", "500万〜1,000万ウォン", "500 萬至 1,000 萬韓元"],
-"t051": ["KRW 10M–30M", "1,000万〜3,000万ウォン", "1,000 萬至 3,000 萬韓元"],
-"t052": ["KRW 30M or more", "3,000万ウォン以上", "3,000 萬韓元以上"],
-"t053": ["Undecided", "未定", "未定"],
-"t054": ["Your biggest challenge right now<span class=\"required\">*</span>", "現在の最も大きな課題<span class=\"required\">*</span>", "目前最大的課題<span class=\"required\">*</span>"],
-"t055": ["Preferred time for consultation", "ご相談の希望日程", "希望諮詢時間"],
-"t056": ["Consent to the collection and use of personal information", "個人情報の収集および利用への同意", "同意蒐集與利用個人資料"],
-"t057": ["I agree to the collection and use of my name, contact number, email and inquiry for the purpose of responding to my inquiry. <span class=\"required\">*</span>", "お問い合わせへの対応のため、氏名、連絡先、メールアドレス、お問い合わせ内容を収集・利用することに同意します。 <span class=\"required\">*</span>", "我同意為回覆洽詢而蒐集與利用姓名、聯絡方式、電子郵件與洽詢內容。 <span class=\"required\">*</span>"],
-"t058": ["Purpose: receiving, categorizing and responding to inquiries and keeping processing records / Retention: 12 months from receipt / You may refuse consent, but we will not be able to receive your inquiry. <a href=\"privacy-policy.html\" target=\"_blank\" rel=\"noopener\">View privacy policy ↗</a>", "収集目的：お問い合わせの受付・分類・返信および処理記録の管理／保有期間：受付日から12か月／同意を拒否することもできますが、その場合はお問い合わせを受け付けられません。 <a href=\"privacy-policy.html\" target=\"_blank\" rel=\"noopener\">個人情報処理方針を見る ↗</a>", "蒐集目的：受理、分類、回覆洽詢及管理處理紀錄／保存期間：自受理日起 12 個月／您可拒絕同意，但將無法受理洽詢。 <a href=\"privacy-policy.html\" target=\"_blank\" rel=\"noopener\">查看個人資料處理方針 ↗</a>"],
-"t059": ["Submit inquiry", "お問い合わせを送信する", "送出洽詢"],
-"t060": ["Choose a different inquiry type", "お問い合わせの種類を選び直す", "重新選擇洽詢類型"],
-"t061": ["Information", "ご案内", "說明"],
-"t062": ["How the consultation works", "ご相談の流れ", "諮詢流程"],
-"t063": ["Inquiry received and basic details confirmed", "お問い合わせの受付と基本情報の確認", "受理洽詢並確認基本資訊"],
-"t064": ["Advance review by the person in charge", "担当者による事前検討", "負責人事前評估"],
-"t065": ["Online or in-person diagnostic meeting", "オンラインまたは対面での診断ミーティング", "線上或面對面診斷會議"],
-"t066": ["Proposal for scope, KPIs and operating plan", "範囲・KPI・運営案のご提案", "提出範圍、KPI 與營運方案"],
-"t067": ["Contract and onboarding discussion", "契約およびオンボーディングの協議", "洽談契約與導入"],
-"t068": ["Expected reply", "返信の目安", "預計回覆"],
-"t069": ["We aim for the person in charge to review your inquiry within 1–3 business days.", "営業日ベースで1〜3日以内に担当者が確認することを目安としています。", "我們以負責人於 1–3 個工作天內確認為目標。"],
-"t070": ["Final integration items", "最終連携項目", "最終串接項目"],
-"t071": ["CRM classification, UTM, staff notifications, auto-reply and spam protection are connected.", "CRM分類、UTM、担当者への通知、自動返信、スパム防止機能をつなぎます。", "串接 CRM 分類、UTM、負責人通知、自動回覆與防垃圾訊息功能。"]
+"t001": [
+"We diagnose challenges in international patient acquisition, global marketing, consultation and CRM, and hospital operations.",
+"海外患者誘致、グローバルマーケティング、相談・CRM、病院運営の課題を診断します。",
+"診斷海外患者招攬、全球行銷、諮詢與 CRM 及醫院營運課題。"
+],
+"t002": [
+"Hospital Growth Consultation | Medihim",
+"病院成長のご相談 | メディヒム",
+"醫院成長諮詢 | Medihim"
+],
+"t003": [
+"We diagnose challenges in international patient acquisition, global marketing, consultation and CRM, and hospital operations.",
+"海外患者誘致、グローバルマーケティング、相談・CRM、病院運営の課題を診断します。",
+"診斷海外患者招攬、全球行銷、諮詢與 CRM 及醫院營運課題。"
+],
+"t004": [
+"Medihim | Connecting international patients' healthcare choices with the sustainable growth of hospitals.",
+"メディヒム | 海外の患者様の医療選択と、病院の持続的な成長をつなぎます。",
+"Medihim | 連結海外患者的醫療選擇與醫院的永續成長。"
+],
+"t005": [
+"Enter the hospital name",
+"病院名をご記入ください",
+"請輸入醫院名稱"
+],
+"t006": [
+"Enter your name",
+"お名前をご記入ください",
+"請輸入姓名"
+],
+"t007": [
+"e.g. Gangnam-gu, Seoul",
+"例：ソウル江南区",
+"例：首爾江南區"
+],
+"t008": [
+"e.g. Dermatology, Plastic surgery",
+"例：皮膚科、美容外科",
+"例：皮膚科、整形外科"
+],
+"t009": [
+"Please describe your current problem and the goal you expect in detail.",
+"現在の課題と期待する目標を具体的にご記入ください。",
+"請具體填寫目前的問題與期望目標。"
+],
+"t010": [
+"e.g. June 25, afternoon",
+"例：6月25日 午後",
+"例：6 月 25 日下午"
+],
+"t011": [
+"Hospital Growth Consultation | Medihim",
+"病院成長のご相談 | メディヒム",
+"醫院成長諮詢 | Medihim"
+],
+"t012": [
+"<a href=\"index.html\">Home</a> › <a href=\"contact.html\">Contact</a> › Hospital Growth Consultation",
+"<a href=\"index.html\">ホーム</a> › <a href=\"contact.html\">お問い合わせ</a> › 病院成長のご相談",
+"<a href=\"index.html\">首頁</a> › <a href=\"contact.html\">聯絡我們</a> › 醫院成長諮詢"
+],
+"t013": [
+"Hospital Growth Consultation",
+"病院成長のご相談",
+"醫院成長諮詢"
+],
+"t014": [
+"We diagnose challenges in international patient acquisition, global marketing, consultation and CRM, and hospital operations.",
+"海外患者誘致、グローバルマーケティング、相談・CRM、病院運営の課題を診断します。",
+"診斷海外患者招攬、全球行銷、諮詢與 CRM 及醫院營運課題。"
+],
+"t015": [
+"<b>Do not enter sensitive information</b><br>Do not enter patients' personal or medical information such as names, national ID numbers, passport numbers, medical records, prescriptions or test results.",
+"<b>機微情報の入力禁止</b><br>患者様のお名前、住民登録番号、パスポート番号、診療記録、処方箋、検査結果など、患者様の個人情報と医療情報は入力しないでください。",
+"<b>請勿輸入敏感資訊</b><br>請勿輸入患者姓名、身分證號、護照號碼、病歷、處方箋、檢查結果等患者個人資料與醫療資訊。"
+],
+"t016": [
+"Basic information",
+"基本情報",
+"基本資訊"
+],
+"t017": [
+"Hospital name<span class=\"required\">*</span>",
+"病院名<span class=\"required\">*</span>",
+"醫院名稱<span class=\"required\">*</span>"
+],
+"t018": [
+"Contact person<span class=\"required\">*</span>",
+"ご担当者名<span class=\"required\">*</span>",
+"聯絡人<span class=\"required\">*</span>"
+],
+"t019": [
+"Phone<span class=\"required\">*</span>",
+"電話番号<span class=\"required\">*</span>",
+"電話<span class=\"required\">*</span>"
+],
+"t020": [
+"Email<span class=\"required\">*</span>",
+"メールアドレス<span class=\"required\">*</span>",
+"電子郵件<span class=\"required\">*</span>"
+],
+"t021": [
+"Hospital location",
+"病院の所在地",
+"醫院所在地"
+],
+"t022": [
+"Specialty<span class=\"required\">*</span>",
+"診療科目<span class=\"required\">*</span>",
+"科別<span class=\"required\">*</span>"
+],
+"t023": [
+"Consultation details",
+"ご相談の内容",
+"諮詢資訊"
+],
+"t024": [
+"Service of interest<span class=\"required\">*</span>",
+"ご希望の事業領域<span class=\"required\">*</span>",
+"希望業務領域<span class=\"required\">*</span>"
+],
+"t025": [
+"Please select",
+"選択してください",
+"請選擇"
+],
+"t026": [
+"Joining the IPPEO platform",
+"イッポへの参加",
+"加入 IPPEO 平台"
+],
+"t027": [
+"International patient acquisition",
+"海外患者誘致",
+"海外患者招攬"
+],
+"t028": [
+"Global hospital marketing",
+"グローバル病院マーケティング",
+"全球醫院行銷"
+],
+"t029": [
+"Consultation & booking operations",
+"相談・予約運営",
+"諮詢與預約營運"
+],
+"t030": [
+"CRM & data setup",
+"CRM・データ構築",
+"CRM 與數據建置"
+],
+"t031": [
+"Hospital operations consulting",
+"病院運営コンサルティング",
+"醫院營運顧問"
+],
+"t032": [
+"MSO & new business",
+"MSO・新規事業",
+"MSO 與新事業"
+],
+"t033": [
+"Target country<span class=\"required\">*</span>",
+"ご希望の国<span class=\"required\">*</span>",
+"目標國家<span class=\"required\">*</span>"
+],
+"t034": [
+"Please select",
+"選択してください",
+"請選擇"
+],
+"t035": [
+"Japan",
+"日本",
+"日本"
+],
+"t036": [
+"China",
+"中国",
+"中國"
+],
+"t037": [
+"English-speaking markets",
+"英語圏",
+"英語市場"
+],
+"t038": [
+"Southeast Asia",
+"東南アジア",
+"東南亞"
+],
+"t039": [
+"Multiple countries",
+"複数の国",
+"多個國家"
+],
+"t040": [
+"Undecided",
+"未定",
+"未定"
+],
+"t041": [
+"Currently working with international patients?",
+"現在の海外患者対応の状況",
+"目前是否接待海外患者"
+],
+"t042": [
+"Please select",
+"選択してください",
+"請選擇"
+],
+"t043": [
+"Yes, currently",
+"対応中",
+"營運中"
+],
+"t044": [
+"Preparing",
+"準備中",
+"準備中"
+],
+"t045": [
+"Have done so before",
+"対応経験あり",
+"曾有經驗"
+],
+"t046": [
+"Considering for the first time",
+"初めて検討中",
+"首次評估"
+],
+"t047": [
+"Monthly marketing budget",
+"月間マーケティング予算",
+"每月行銷預算"
+],
+"t048": [
+"Please select",
+"選択してください",
+"請選擇"
+],
+"t049": [
+"Under KRW 5M",
+"500万ウォン未満",
+"未滿 500 萬韓元"
+],
+"t050": [
+"KRW 5M–10M",
+"500万〜1,000万ウォン",
+"500 萬至 1,000 萬韓元"
+],
+"t051": [
+"KRW 10M–30M",
+"1,000万〜3,000万ウォン",
+"1,000 萬至 3,000 萬韓元"
+],
+"t052": [
+"KRW 30M or more",
+"3,000万ウォン以上",
+"3,000 萬韓元以上"
+],
+"t053": [
+"Undecided",
+"未定",
+"未定"
+],
+"t054": [
+"Your biggest challenge right now<span class=\"required\">*</span>",
+"現在の最も大きな課題<span class=\"required\">*</span>",
+"目前最大的課題<span class=\"required\">*</span>"
+],
+"t055": [
+"Preferred time for consultation",
+"ご相談の希望日程",
+"希望諮詢時間"
+],
+"t056": [
+"Consent to the collection and use of personal information",
+"個人情報の収集および利用への同意",
+"同意蒐集與利用個人資料"
+],
+"t057": [
+"I agree to the collection and use of my name, contact number, email and inquiry for the purpose of responding to my inquiry. <span class=\"required\">*</span>",
+"お問い合わせへの対応のため、氏名、連絡先、メールアドレス、お問い合わせ内容を収集・利用することに同意します。 <span class=\"required\">*</span>",
+"我同意為回覆洽詢而蒐集與利用姓名、聯絡方式、電子郵件與洽詢內容。 <span class=\"required\">*</span>"
+],
+"t058": [
+"Purpose: receiving, categorizing and responding to inquiries and keeping processing records / Retention: 12 months from receipt / You may refuse consent, but we will not be able to receive your inquiry. <a href=\"privacy-policy.html\" target=\"_blank\" rel=\"noopener\">View privacy policy ↗</a>",
+"収集目的：お問い合わせの受付・分類・返信および処理記録の管理／保有期間：受付日から12か月／同意を拒否することもできますが、その場合はお問い合わせを受け付けられません。 <a href=\"privacy-policy.html\" target=\"_blank\" rel=\"noopener\">個人情報処理方針を見る ↗</a>",
+"蒐集目的：受理、分類、回覆洽詢及管理處理紀錄／保存期間：自受理日起 12 個月／您可拒絕同意，但將無法受理洽詢。 <a href=\"privacy-policy.html\" target=\"_blank\" rel=\"noopener\">查看個人資料處理方針 ↗</a>"
+],
+"t059": [
+"Submit inquiry",
+"お問い合わせを送信する",
+"送出洽詢"
+],
+"t060": [
+"Choose a different inquiry type",
+"お問い合わせの種類を選び直す",
+"重新選擇洽詢類型"
+],
+"t061": [
+"Information",
+"ご案内",
+"說明"
+],
+"t062": [
+"How the consultation works",
+"ご相談の流れ",
+"諮詢流程"
+],
+"t063": [
+"Inquiry received and basic details confirmed",
+"お問い合わせの受付と基本情報の確認",
+"受理洽詢並確認基本資訊"
+],
+"t064": [
+"Advance review by the person in charge",
+"担当者による事前検討",
+"負責人事前評估"
+],
+"t065": [
+"Online or in-person diagnostic meeting",
+"オンラインまたは対面での診断ミーティング",
+"線上或面對面診斷會議"
+],
+"t066": [
+"Proposal for scope, KPIs and operating plan",
+"範囲・KPI・運営案のご提案",
+"提出範圍、KPI 與營運方案"
+],
+"t067": [
+"Contract and onboarding discussion",
+"契約およびオンボーディングの協議",
+"洽談契約與導入"
+],
+"t068": [
+"Expected reply",
+"返信の目安",
+"預計回覆"
+],
+"t069": [
+"The person in charge will review your inquiry and contact you within 1–3 business days.",
+"営業日ベースで1〜3日以内に、担当者が確認のうえご連絡いたします。",
+"負責人將於 1–3 個工作天內確認並與您聯繫。"
+],
+"t070": [
+"Final integration items",
+"最終連携項目",
+"最終串接項目"
+],
+"t071": [
+"CRM classification, UTM, staff notifications, auto-reply and spam protection are connected.",
+"CRM分類、UTM、担当者への通知、自動返信、スパム防止機能をつなぎます。",
+"串接 CRM 分類、UTM、負責人通知、自動回覆與防垃圾訊息功能。"
+]
 }
